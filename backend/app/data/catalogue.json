@@ -1,0 +1,437 @@
+{
+ "verified_on": "2026-12-28",
+ "countries": [
+  {
+   "name": "England",
+   "leagues": [
+    {
+     "sport": "football",
+     "name": "Premier League",
+     "tier": 1,
+     "calendar": "split",
+     "teams": [
+      "Arsenal",
+      "Aston Villa",
+      "Bournemouth",
+      "Brentford",
+      "Brighton & Hove Albion",
+      "Chelsea",
+      "Coventry City",
+      "Crystal Palace",
+      "Everton",
+      "Fulham",
+      "Hull City",
+      "Ipswich Town",
+      "Leeds United",
+      "Liverpool",
+      "Manchester City",
+      "Manchester United",
+      "Newcastle United",
+      "Nottingham Forest",
+      "Sunderland",
+      "Tottenham Hotspur"
+     ]
+    },
+    {
+     "sport": "football",
+     "name": "EFL Championship",
+     "tier": 2,
+     "calendar": "split",
+     "teams": [
+      "Birmingham City",
+      "Blackburn Rovers",
+      "Bolton Wanderers",
+      "Bristol City",
+      "Burnley",
+      "Cardiff City",
+      "Charlton Athletic",
+      "Derby County",
+      "Lincoln City",
+      "Middlesbrough",
+      "Millwall",
+      "Norwich City",
+      "Portsmouth",
+      "Preston North End",
+      "Queens Park Rangers",
+      "Sheffield United",
+      "Southampton",
+      "Stoke City",
+      "Swansea City",
+      "Watford",
+      "West Bromwich Albion",
+      "West Ham United",
+      "Wolverhampton Wanderers",
+      "Wrexham"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Spain",
+   "leagues": [
+    {
+     "sport": "football",
+     "name": "La Liga",
+     "tier": 1,
+     "calendar": "split",
+     "teams": [
+      "Alavés",
+      "Athletic Bilbao",
+      "Atlético Madrid",
+      "Barcelona",
+      "Celta Vigo",
+      "Deportivo A Coruña",
+      "Elche",
+      "Espanyol",
+      "Getafe",
+      "Levante",
+      "Málaga",
+      "Osasuna",
+      "Racing Santander",
+      "Rayo Vallecano",
+      "Real Betis",
+      "Real Madrid",
+      "Real Sociedad",
+      "Sevilla",
+      "Valencia",
+      "Villarreal"
+     ]
+    },
+    {
+     "sport": "football",
+     "name": "Segunda División",
+     "tier": 2,
+     "calendar": "split",
+     "teams": [
+      "Albacete",
+      "Almería",
+      "Andorra",
+      "Burgos",
+      "Cádiz",
+      "Castellón",
+      "Celta Fortuna",
+      "Ceuta",
+      "Córdoba",
+      "Eibar",
+      "Eldense",
+      "Girona",
+      "Granada",
+      "Las Palmas",
+      "Leganés",
+      "Mallorca",
+      "Oviedo",
+      "Real Sociedad B",
+      "Sabadell",
+      "Sporting Gijón",
+      "Tenerife",
+      "Valladolid"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Italy",
+   "leagues": [
+    {
+     "sport": "football",
+     "name": "Serie A",
+     "tier": 1,
+     "calendar": "split",
+     "teams": [
+      "Atalanta",
+      "Bologna",
+      "Cagliari",
+      "Como",
+      "Fiorentina",
+      "Frosinone",
+      "Genoa",
+      "Inter Milan",
+      "Juventus",
+      "Lazio",
+      "Lecce",
+      "AC Milan",
+      "Monza",
+      "Napoli",
+      "Parma",
+      "Roma",
+      "Sassuolo",
+      "Torino",
+      "Udinese",
+      "Venezia"
+     ]
+    },
+    {
+     "sport": "football",
+     "name": "Serie B",
+     "tier": 2,
+     "calendar": "split",
+     "teams": [
+      "Arezzo",
+      "Ascoli",
+      "Avellino",
+      "Benevento",
+      "Carrarese",
+      "Catanzaro",
+      "Cesena",
+      "Cremonese",
+      "Empoli",
+      "Hellas Verona",
+      "Juve Stabia",
+      "Mantova",
+      "Modena",
+      "Padova",
+      "Palermo",
+      "Pisa",
+      "Sampdoria",
+      "Südtirol",
+      "Vicenza",
+      "Virtus Entella"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Germany",
+   "leagues": [
+    {
+     "sport": "football",
+     "name": "Bundesliga",
+     "tier": 1,
+     "calendar": "split",
+     "teams": [
+      "FC Augsburg",
+      "Union Berlin",
+      "Werder Bremen",
+      "Borussia Dortmund",
+      "SV Elversberg",
+      "Eintracht Frankfurt",
+      "SC Freiburg",
+      "Hamburger SV",
+      "TSG Hoffenheim",
+      "1. FC Köln",
+      "RB Leipzig",
+      "Bayer Leverkusen",
+      "Mainz 05",
+      "Borussia Mönchengladbach",
+      "Bayern Munich",
+      "SC Paderborn",
+      "Schalke 04",
+      "VfB Stuttgart"
+     ]
+    },
+    {
+     "sport": "football",
+     "name": "2. Bundesliga",
+     "tier": 2,
+     "calendar": "split",
+     "teams": [
+      "Hertha BSC",
+      "Arminia Bielefeld",
+      "VfL Bochum",
+      "Eintracht Braunschweig",
+      "Energie Cottbus",
+      "Darmstadt 98",
+      "Dynamo Dresden",
+      "Greuther Fürth",
+      "Hannover 96",
+      "1. FC Heidenheim",
+      "1. FC Kaiserslautern",
+      "Karlsruher SC",
+      "Holstein Kiel",
+      "1. FC Magdeburg",
+      "1. FC Nürnberg",
+      "VfL Osnabrück",
+      "FC St. Pauli",
+      "VfL Wolfsburg"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "France",
+   "leagues": [
+    {
+     "sport": "football",
+     "name": "Ligue 1",
+     "tier": 1,
+     "calendar": "split",
+     "teams": [
+      "Angers",
+      "Auxerre",
+      "Brest",
+      "Le Havre",
+      "Le Mans",
+      "Lens",
+      "Lille",
+      "Lorient",
+      "Lyon",
+      "Marseille",
+      "Monaco",
+      "Nice",
+      "Paris FC",
+      "Paris Saint-Germain",
+      "Rennes",
+      "Strasbourg",
+      "Toulouse",
+      "Troyes"
+     ]
+    },
+    {
+     "sport": "football",
+     "name": "Ligue 2",
+     "tier": 2,
+     "calendar": "split",
+     "teams": [
+      "Annecy",
+      "Boulogne",
+      "Clermont",
+      "Dijon",
+      "Dunkerque",
+      "Grenoble",
+      "Guingamp",
+      "Laval",
+      "Metz",
+      "Montpellier",
+      "Nancy",
+      "Nantes",
+      "Pau",
+      "Red Star",
+      "Reims",
+      "Rodez",
+      "Saint-Étienne",
+      "Sochaux"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Vietnam",
+   "leagues": [
+    {
+     "sport": "football",
+     "name": "V.League 1",
+     "tier": 1,
+     "calendar": "split",
+     "teams": [
+      "Bac Ninh",
+      "Cong An Hanoi",
+      "Cong An Ho Chi Minh City",
+      "Dong Nai City",
+      "Haiphong",
+      "Hanoi FC",
+      "Hoang Anh Gia Lai",
+      "Hong Linh Ha Tinh",
+      "Ninh Binh",
+      "SHB Da Nang",
+      "Song Lam Nghe An",
+      "Thanh Hoa",
+      "The Cong-Viettel",
+      "Thep Xanh Nam Dinh"
+     ]
+    },
+    {
+     "sport": "football",
+     "name": "V.League 2",
+     "tier": 2,
+     "calendar": "split",
+     "teams": [
+      "Aurora Saigon United",
+      "Becamex Ho Chi Minh City",
+      "Cong An Nhan Dan",
+      "Ho Chi Minh City FC",
+      "Hue",
+      "Hung Yen",
+      "Khatoco Khanh Hoa",
+      "Lam Dong",
+      "Long An",
+      "Quy Nhon United",
+      "Thai Nguyen",
+      "Thep Can Tho",
+      "Van Hien University",
+      "Xuan Thien Phu Tho"
+     ]
+    },
+    {
+     "sport": "basketball",
+     "name": "VBA",
+     "tier": 1,
+     "calendar": "year",
+     "teams": [
+      "Cantho Catfish",
+      "Danang Dragons",
+      "Hanoi Buffaloes",
+      "Ho Chi Minh City Wings",
+      "Nha Trang Dolphins",
+      "Saigon Heat"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "United States & Canada",
+   "leagues": [
+    {
+     "sport": "basketball",
+     "name": "NBA",
+     "tier": 1,
+     "calendar": "split",
+     "teams": [
+      "Atlanta Hawks",
+      "Boston Celtics",
+      "Brooklyn Nets",
+      "Charlotte Hornets",
+      "Chicago Bulls",
+      "Cleveland Cavaliers",
+      "Dallas Mavericks",
+      "Denver Nuggets",
+      "Detroit Pistons",
+      "Golden State Warriors",
+      "Houston Rockets",
+      "Indiana Pacers",
+      "LA Clippers",
+      "Los Angeles Lakers",
+      "Memphis Grizzlies",
+      "Miami Heat",
+      "Milwaukee Bucks",
+      "Minnesota Timberwolves",
+      "New Orleans Pelicans",
+      "New York Knicks",
+      "Oklahoma City Thunder",
+      "Orlando Magic",
+      "Philadelphia 76ers",
+      "Phoenix Suns",
+      "Portland Trail Blazers",
+      "Sacramento Kings",
+      "San Antonio Spurs",
+      "Toronto Raptors",
+      "Utah Jazz",
+      "Washington Wizards"
+     ]
+    },
+    {
+     "sport": "basketball",
+     "name": "WNBA",
+     "tier": 1,
+     "calendar": "year",
+     "teams": [
+      "Atlanta Dream",
+      "Chicago Sky",
+      "Connecticut Sun",
+      "Indiana Fever",
+      "New York Liberty",
+      "Toronto Tempo",
+      "Washington Mystics",
+      "Dallas Wings",
+      "Golden State Valkyries",
+      "Las Vegas Aces",
+      "Los Angeles Sparks",
+      "Minnesota Lynx",
+      "Phoenix Mercury",
+      "Portland Fire",
+      "Seattle Storm"
+     ]
+    }
+   ]
+  }
+ ]
+}
